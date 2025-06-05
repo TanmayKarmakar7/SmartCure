@@ -36,7 +36,7 @@ const Navbar = () => {
             <hr className='border-none outline-none h-0.5 bg-[#58C87E] w-3/5 m-auto hidden' />
         </NavLink>
 
-        <NavLink to='' className='mt-[2px] flex items-center gap-[6px] border border-gray-300 px-3 rounded-full'>
+        <NavLink to='https://smart-cure-admin.vercel.app/' className='mt-[2px] flex items-center gap-[6px] border border-gray-300 px-3 rounded-full'>
             <li className='py-1 text-xs'>Admin Panel</li>
             <img src={assets.admin_panel} alt="admin-panel" className='w-5 mt-[2px]' />
         </NavLink>
@@ -72,7 +72,7 @@ const Navbar = () => {
             <NavLink className='px-4 py-2 rounded inline-block' to={"/doctors"} onClick={() => setShowMenu(false)}><p>DOCTORS</p></NavLink>
             <NavLink className='px-4 py-2 rounded inline-block' to={"/about"} onClick={() => setShowMenu(false)}><p>ABOUT</p></NavLink>
             <NavLink className='px-4 py-2 rounded inline-block' to={"/contact"} onClick={() => setShowMenu(false)}><p>CONTACT</p></NavLink>
-            <NavLink to='' className='mt-2 flex items-center border px-5 py-1 border-green-300 rounded-full text-sm'>Admin Panel<img src={assets.admin_panel} className='w-5 ml-2 mt-[2px]' /></NavLink>
+            <NavLink to='https://smart-cure-admin.vercel.app/' className='mt-2 flex items-center border px-5 py-1 border-green-300 rounded-full text-sm'>Admin Panel<img src={assets.admin_panel} className='w-5 ml-2 mt-[2px]' /></NavLink>
           </ul>
         </div>
       </div>
