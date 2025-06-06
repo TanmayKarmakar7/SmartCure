@@ -46,15 +46,15 @@ const DoctorProfile = () => {
 
   return profileData && (
     <div>
-      <div className='flex gap-4 m-5'>
+      <div className='flex max-lg:flex-col gap-4 m-5'>
         {/* Doctor image */}
         <div>
           <img src={profileData.image} alt="Doctor-image" className='bg-[#58C87E] w-full sm:max-w-64 rounded-lg' />
         </div>
         {/* Doctor information */}
         <div className='flex-1 border border-stone-100 rounded-lg bg-white p-8 py-7'>
-          <p className='flex items-center gap-2 text-3xl font-medium text-gray-800'>{profileData.name}</p>
-          <div className='flex items-center gap-2 mt-1 text-gray-600'>
+          <p className='flex items-center gap-2 text-xl sm:text-3xl font-medium text-gray-800'>{profileData.name}</p>
+          <div className='flex items-center gap-2 mt-1 text-gray-600 max-sm:text-sm'>
             <p>{profileData.degree} ~ {profileData.speciality}</p>
             <button className='py-0.5 px-2 text-xs rounded-full border border-gray-300'>{profileData.experience}</button>
           </div>

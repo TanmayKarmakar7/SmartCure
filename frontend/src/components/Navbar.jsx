@@ -55,7 +55,14 @@ const Navbar = () => {
                     </div>
                 </div>
             </div> 
-            : <button onClick={() => navigate('/login')} className='bg-[#58C87E] text-white px-8 py-3 rounded-full hidden md:block cursor-pointer'>Create account</button>
+            : <button onClick={() => navigate('/login')} className='bg-[#58C87E] text-white px-8 py-3 rounded-full hidden sm:block cursor-pointer'>Create account</button>
+        }
+
+        {
+          
+          !token && !userData && <button onClick={() => navigate('/login')} className='block sm:hidden'>
+            <img src={assets.add} className="w-10" />
+          </button>
         }
 
         <img onClick={() => setShowMenu(true)} src={assets.menu_icon} alt="menu-icon" className='w-9 lg:hidden ml-5' />

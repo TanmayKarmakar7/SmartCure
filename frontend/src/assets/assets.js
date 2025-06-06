@@ -47,6 +47,7 @@ import github from './github.png'
 import whatsapp from './whatsapp.png'
 import tanmay from './tanmay-img.png'
 import umesh from './umesh-img.png'
+import add from './add-friend.png'
 
 
 export const assets = {
@@ -76,7 +77,8 @@ export const assets = {
     github,
     whatsapp,
     tanmay,
-    umesh
+    umesh,
+    add,
 }
 
 export const specialityData = [

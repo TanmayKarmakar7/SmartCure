@@ -34,6 +34,11 @@ const MyAppointsments = () => {
 
   
   const cancelAppointment = async (appointmentId) => {
+    
+     const confirmCancel = window.confirm("Are you sure you want to cancel this appointment?");
+  
+    if (!confirmCancel) return;
+
     try {
       const {data} = await axios.post(backendUrl + '/api/user/cancel-appointment', {appointmentId}, {headers: {token}})
 
