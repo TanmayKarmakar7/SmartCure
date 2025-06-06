@@ -10,24 +10,24 @@ const Sidebar = () => {
     const {dToken} = useContext(DoctorContext)
 
   return (
-    <div className='min-h-screen bg-white border-r border-gray-200 shadow'>
+    <div className='min-h-screen bg-white border-r border-r-gray-200 shadow min-w-16 md:min-w-64 overflow-hidden'>
         {
             aToken && <ul className='text-[#515151] mt-5'>
-                <NavLink to={'/admin-dashboard'} className={({isActive}) => `flex items-center gap-3 py-3.5 px-3 lg:px-9 lg:min-w-72 cursor-pointer ${isActive ? 'bg-[#F2F3FF] border-r-4 border-[#58C87E]' : ''}`}>
+                <NavLink to={'/admin-dashboard'} className={({isActive}) => `flex items-center gap-3 py-3.5 px-3 md:px-7 md:min-w-64 cursor-pointer ${isActive ? 'bg-[#F2F3FF] border-r-4 border-[#58C87E]' : ''}`}>
                     <img src={assets.home_icon} alt="home-icon" />
-                    <p className='hidden lg:block'>Dashboard</p>
+                    <p className='hidden md:block'>Dashboard</p>
                 </NavLink>
-                <NavLink to={'/all-appointments'} className={({isActive}) => `flex items-center gap-3 py-3.5 px-3 lg:px-9 lg:min-w-72 cursor-pointer ${isActive ? 'bg-[#F2F3FF] border-r-4 border-[#58C87E]' : ''}`}>
+                <NavLink to={'/all-appointments'} className={({isActive}) => `flex items-center gap-3 py-3.5 px-3 md:px-7 md:min-w-64 cursor-pointer ${isActive ? 'bg-[#F2F3FF] border-r-4 border-[#58C87E]' : ''}`}>
                     <img src={assets.appointment_icon} alt="home-icon" />
-                    <p className='hidden lg:block'>Appointments</p>
+                    <p className='hidden md:block'>Appointments</p>
                 </NavLink>
-                <NavLink to={'/add-doctor'} className={({isActive}) => `flex items-center gap-3 py-3.5 px-3 lg:px-9 lg:min-w-72 cursor-pointer ${isActive ? 'bg-[#F2F3FF] border-r-4 border-[#58C87E]' : ''}`}>
+                <NavLink to={'/add-doctor'} className={({isActive}) => `flex items-center gap-3 py-3.5 px-3 md:px-7 md:min-w-64 cursor-pointer ${isActive ? 'bg-[#F2F3FF] border-r-4 border-[#58C87E]' : ''}`}>
                     <img src={assets.add_icon} alt="home-icon" />
-                    <p className='hidden lg:block'>Add Doctor</p>
+                    <p className='hidden md:block'>Add Doctor</p>
                 </NavLink>
-                <NavLink to={'/doctor-list'} className={({isActive}) => `flex items-center gap-3 py-3.5 px-3 lg:px-9 lg:min-w-72 cursor-pointer ${isActive ? 'bg-[#F2F3FF] border-r-4 border-[#58C87E]' : ''}`}>
+                <NavLink to={'/doctor-list'} className={({isActive}) => `flex items-center gap-3 py-3.5 px-3 md:px-7 md:min-w-64 cursor-pointer ${isActive ? 'bg-[#F2F3FF] border-r-4 border-[#58C87E]' : ''}`}>
                     <img src={assets.people_icon} alt="home-icon" />
-                    <p className='hidden lg:block'>Doctors List</p>
+                    <p className='hidden md:block'>Doctors List</p>
                 </NavLink>
             </ul>
         }
@@ -36,17 +36,17 @@ const Sidebar = () => {
 
         {
             dToken && <ul className='text-[#515151] mt-5'>
-                <NavLink to={'/doctor-dashboard'} className={({isActive}) => `flex items-center gap-3 py-3.5 px-3 lg:px-9 lg:min-w-72 cursor-pointer ${isActive ? 'bg-[#F2F3FF] border-r-4 border-[#58C87E]' : ''}`}>
+                <NavLink to={'/doctor-dashboard'} className={({isActive}) => `flex items-center gap-3 py-3.5 px-3 md:px-7 md:min-w-64 cursor-pointer ${isActive ? 'bg-[#F2F3FF] border-r-4 border-[#58C87E]' : ''}`}>
                     <img src={assets.home_icon} alt="home-icon" />
-                    <p className='hidden lg:block'>Dashboard</p>
+                    <p className='hidden md:block'>Dashboard</p>
                 </NavLink>
-                <NavLink to={'/doctor-appointments'} className={({isActive}) => `flex items-center gap-3 py-3.5 px-3 lg:px-9 lg:min-w-72 cursor-pointer ${isActive ? 'bg-[#F2F3FF] border-r-4 border-[#58C87E]' : ''}`}>
+                <NavLink to={'/doctor-appointments'} className={({isActive}) => `flex items-center gap-3 py-3.5 px-3 md:px-7 md:min-w-64 cursor-pointer ${isActive ? 'bg-[#F2F3FF] border-r-4 border-[#58C87E]' : ''}`}>
                     <img src={assets.appointment_icon} alt="home-icon" />
-                    <p className='hidden lg:block'>Appointments</p>
+                    <p className='hidden md:block'>Appointments</p>
                 </NavLink>
-                <NavLink to={'/doctor-profile'} className={({isActive}) => `flex items-center gap-3 py-3.5 px-3 lg:px-9 lg:min-w-72 cursor-pointer ${isActive ? 'bg-[#F2F3FF] border-r-4 border-[#58C87E]' : ''}`}>
+                <NavLink to={'/doctor-profile'} className={({isActive}) => `flex items-center gap-3 py-3.5 px-3 md:px-7 md:min-w-64 cursor-pointer ${isActive ? 'bg-[#F2F3FF] border-r-4 border-[#58C87E]' : ''}`}>
                     <img src={assets.people_icon} alt="home-icon" />
-                    <p className='hidden lg:block'>Profile</p>
+                    <p className='hidden md:block'>Profile</p>
                 </NavLink>
             </ul>
         }

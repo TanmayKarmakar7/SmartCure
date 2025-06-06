@@ -1,7 +1,10 @@
-import React from 'react'
-import { assets } from '../assets/assets'
+import React, { useState } from 'react';
+import { assets } from '../assets/assets';
+import OurAbout from './OurAbout';
 
 const Contact = () => {
+  const [showAbout, setShowAbout] = useState(false);
+
   return (
     <div>
       <div>
@@ -26,14 +29,22 @@ const Contact = () => {
             </div>
             <div className='flex flex-col gap-1'>
               <p className='font-semibold text-lg text-gray-600'>OUR EMAILS:</p>
-              <p className='text-gray-500'>tanmaykarmakar746@gmail.com  <br /> umeshdeogharia16@gmail.com</p>
+              <p className='text-gray-500'>tanmaykarmakar746@gmail.com<br />umeshdeogharia16@gmail.com</p>
             </div>
-            <button className='border border-black px-8 py-4 text-sm hover:bg-black hover:text-white transition-all duration-300'>Let's Connect</button>
+            <button
+              className='border border-black px-8 py-4 text-sm hover:bg-black hover:text-white transition-all duration-300 cursor-pointer'
+              onClick={() => setShowAbout(true)}
+            >
+              Let's Connect
+            </button>
           </div>
         </div>
       </div>
-    </div>
-  )
-}
 
-export default Contact
+      {/* Show popup conditionally */}
+      {showAbout && <OurAbout onClose={() => setShowAbout(false)} />}
+    </div>
+  );
+};
+
+export default Contact;
