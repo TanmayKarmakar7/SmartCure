@@ -3,12 +3,14 @@ import { AppContext } from "../context/AppContext";
 import axios from "axios";
 import { toast } from "react-toastify";
 import { useNavigate } from "react-router-dom";
+import { assets } from '../assets/assets'
 
 const Login = () => {
   const [state, setState] = useState("Sign up");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [name, setName] = useState("");
+  const [showPassword, setshowPassword] = useState(false);
 
   const navigate = useNavigate()
 
@@ -85,16 +87,17 @@ const Login = () => {
             value={email}
           />
         </div>
-        <div className="w-full">
+        <div className="w-full relative">
           <p>Password</p>
           <input
-            className="border border-zinc-300 rounded w-full p-2 mt-1"
-            type="password"
+            className="border border-zinc-300 rounded w-full p-2 mt-1 text-[13px]"
+            type={showPassword ? "text" : "password"}
             name=""
             id=""
             onChange={(e) => setPassword(e.target.value)}
             value={password}
           />
+          <img src={showPassword ? assets.hide : assets.view} onClick={() => setshowPassword(!showPassword)} className="w-5 absolute bottom-2 right-3 cursor-pointer" />
         </div>
         <button type="submit" className="bg-[#58C87E] text-white w-full py-2 rounded-md text-base mt-2 cursor-pointer">
           {state === "Sign up" ? "Create Account" : "Log In"}

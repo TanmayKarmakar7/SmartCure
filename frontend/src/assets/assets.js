@@ -48,6 +48,8 @@ import whatsapp from './whatsapp.png'
 import tanmay from './tanmay-img.png'
 import umesh from './umesh-img.png'
 import add from './add-friend.png'
+import view from './view.png'
+import hide from './hide.png'
 
 
 export const assets = {
@@ -79,6 +81,8 @@ export const assets = {
     tanmay,
     umesh,
     add,
+    view,
+    hide,
 }
 
 export const specialityData = [
