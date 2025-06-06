@@ -19,7 +19,7 @@ const Dashboard = () => {
   return (
     dashData && (
       <div className="m-5">
-        <div className="flex flex-wrap gap-5">
+        <div className="flex flex-wrap gap-2 md:gap-5">
           <div className="flex items-center gap-3 bg-white px-7 py-4 w-60 border-2 border-green-200 rounded cursor-pointer hover:scale-105 transition-all">
             <img src={assets.doctor_icon} alt="doctor-icon" className="w-14" />
             <div>
@@ -60,7 +60,7 @@ const Dashboard = () => {
         </div>
 
         <div className="bg-white">
-          <div className="flex items-center gap-2.5 px-4 py-4 mt-10 rounded-t border border-green-300">
+          <div className="flex items-center gap-2.5 px-4 py-4 mt-5 md:mt-10 rounded-t border border-green-300">
             <img src={assets.list_icon} alt="list-icon" />
             <p className="font-semibold text-gray-700">Latest Booking</p>
           </div>

@@ -69,7 +69,7 @@ const AddDoctor = () => {
     }
 
   return (
-    <form onSubmit={onSubmitHandler} className='m-5 w-full'>
+    <form onSubmit={onSubmitHandler} className='m-5 w-full overflow-hidden'>
       <p className='mb-3 text-lg font-medium'>Add Doctor</p>
 
       <div className='bg-white px-8 py-8 border border-green-300 rounded w-full max-w-6xl max-h-[80vh] overflow-y-scroll'>
