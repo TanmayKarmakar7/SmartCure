@@ -18,8 +18,8 @@ const DoctorDashboard = () => {
     dashData && (
       <div className="m-5">
         <div className="flex flex-wrap gap-2">
-          <div className="flex items-center gap-3 bg-white w-60 px-7 py-4 border-2 border-green-200 rounded cursor-pointer hover:scale-105 transition-all">
-            <img src={assets.earning_icon} alt="doctor-icon" className="w-14" />
+          <div className="flex items-center gap-3 bg-white w-60 px-7 py-4 border-2 border-green-200 rounded cursor-pointer group">
+            <img src={assets.earning_icon} alt="doctor-icon" className="w-14 group-hover:rotate-[360deg]  transition-all duration-500" />
             <div>
               <p className="text-xl font-semibold text-gray-700">
                 ₹{dashData.earnings}
@@ -28,11 +28,11 @@ const DoctorDashboard = () => {
             </div>
           </div>
 
-          <div className="flex items-center gap-3 bg-white w-60 px-7 py-4 border-2 border-green-200 rounded cursor-pointer hover:scale-105 transition-all">
+          <div className="flex items-center gap-3 bg-white w-60 px-7 py-4 border-2 border-green-200 rounded cursor-pointer group">
             <img
               src={assets.appointments_icon}
               alt="appointments-icon"
-              className="w-14"
+              className="w-14 group-hover:rotate-[360deg]  transition-all duration-500"
             />
             <div>
               <p className="text-xl font-semibold text-gray-700">
@@ -42,11 +42,11 @@ const DoctorDashboard = () => {
             </div>
           </div>
 
-          <div className="flex items-center gap-3 bg-white w-60 px-7 py-4 border-2 border-green-200 rounded cursor-pointer hover:scale-105 transition-all">
+          <div className="flex items-center gap-3 bg-white w-60 px-7 py-4 border-2 border-green-200 rounded cursor-pointer group">
             <img
               src={assets.patients_icon}
               alt="patient-icon"
-              className="w-14"
+              className="w-14 group-hover:rotate-[360deg]  transition-all duration-500"
             />
             <div>
               <p className="text-xl font-semibold text-gray-700">
@@ -87,7 +87,7 @@ const DoctorDashboard = () => {
                 ) : item.isCompleted ? (
                   <p className="text-sm sm:text-xs text-green-400">Completed</p>
                 ) : (
-                  <div className="max-sm:flex">
+                  <div className="flex">
                     <img
                       onClick={() => cancelAppointment(item._id)}
                       src={assets.cancel_icon}

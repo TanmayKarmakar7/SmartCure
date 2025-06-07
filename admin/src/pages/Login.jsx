@@ -11,6 +11,8 @@ const Login = () => {
     const [email, setEmail] = useState('')
     const [password, setPassword] = useState('')
 
+    const [showPassword, setShowPassword] = useState(false)
+
     const {setAToken, backendUrl} = useContext(AdminContext)
 
     const {setDToken} = useContext(DoctorContext)
@@ -60,9 +62,10 @@ const Login = () => {
                 <p>Email</p>
                 <input onChange={(e) => setEmail(e.target.value)} value={email} type="email" required className='border border-[#DADADA] rounded w-full p-2 mt-1' />
             </div>
-            <div className='w-full'>
+            <div className='w-full relative'>
                 <p>Password</p>
-                <input onChange={(e) => setPassword(e.target.value)} value={password} type="password" required className='border border-[#DADADA] rounded w-full p-2 mt-1' />
+                <input onChange={(e) => setPassword(e.target.value)} value={password} type={showPassword ? "text" : "password"} required className='border border-[#DADADA] rounded w-full p-2 mt-1 text-[13px]' />
+                <img src={showPassword ? assets.hide : assets.view} onClick={() => setShowPassword(!showPassword)} className='h-5 absolute bottom-2 right-3 cursor-pointer' />
             </div>
             <button className='bg-[#58C87E] text-white w-full py-2 rounded-md text-base my-[10px] cursor-pointer'>Login</button>
 

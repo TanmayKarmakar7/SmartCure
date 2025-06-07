@@ -4,6 +4,7 @@ import { useState } from "react";
 import axios from "axios";
 import { toast } from "react-toastify";
 import { useEffect } from "react";
+import Swal from 'sweetalert2'
 
 const MyAppointsments = () => {
   const { backendUrl, token, getDoctorsData } = useContext(AppContext);
@@ -34,10 +35,15 @@ const MyAppointsments = () => {
 
   
   const cancelAppointment = async (appointmentId) => {
-    
-     const confirmCancel = window.confirm("Are you sure you want to cancel this appointment?");
-  
-    if (!confirmCancel) return;
+    const result = await Swal.fire({
+      text: 'Do you want to cancel this appointment?',
+      icon: 'question',
+      showCancelButton: true,
+      confirmButtonText: 'Yes',
+      cancelButtonText: 'No'
+    });
+
+    if (!result.isConfirmed) return
 
     try {
       const {data} = await axios.post(backendUrl + '/api/user/cancel-appointment', {appointmentId}, {headers: {token}})
