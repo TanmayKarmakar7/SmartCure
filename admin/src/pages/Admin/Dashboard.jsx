@@ -20,8 +20,8 @@ const Dashboard = () => {
     dashData && (
       <div className="m-5">
         <div className="flex flex-wrap gap-2 md:gap-5">
-          <div className="flex items-center gap-3 bg-white px-7 py-4 w-60 border-2 border-green-200 rounded cursor-pointer hover:scale-105 transition-all">
-            <img src={assets.doctor_icon} alt="doctor-icon" className="w-14" />
+          <div className="flex items-center gap-3 bg-white px-7 py-4 w-60 border-2 border-green-200 rounded cursor-pointer group">
+            <img src={assets.doctor_icon} alt="doctor-icon" className="w-14 group-hover:rotate-[360deg] transition-all duration-500" />
             <div>
               <p className="text-xl font-semibold text-gray-700">
                 {dashData.doctors}
@@ -30,11 +30,11 @@ const Dashboard = () => {
             </div>
           </div>
 
-          <div className="flex items-center gap-3 bg-white px-7 py-4 w-60 border-2 border-green-200 rounded cursor-pointer hover:scale-105 transition-all">
+          <div className="flex items-center gap-3 bg-white px-7 py-4 w-60 border-2 border-green-200 rounded cursor-pointer group">
             <img
               src={assets.appointments_icon}
               alt="appointments-icon"
-              className="w-14"
+              className="w-14 group-hover:rotate-[360deg] transition-all duration-500"
             />
             <div>
               <p className="text-xl font-semibold text-gray-700">
@@ -44,11 +44,11 @@ const Dashboard = () => {
             </div>
           </div>
 
-          <div className="flex items-center gap-3 bg-white px-7 py-4 w-60 border-2 border-green-200 rounded cursor-pointer hover:scale-105 transition-all">
+          <div className="flex items-center gap-3 bg-white px-7 py-4 w-60 border-2 border-green-200 rounded cursor-pointer group">
             <img
               src={assets.patients_icon}
               alt="patient-icon"
-              className="w-14"
+              className="w-14 group-hover:rotate-[360deg] transition-all duration-500"
             />
             <div>
               <p className="text-xl font-semibold text-gray-700">
